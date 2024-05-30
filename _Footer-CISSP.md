@@ -1,0 +1,3 @@
+If you see any question and one of the answers is that you should DO / implement / change / a technical thing, like make a firewall change to resolve a security issue, that will NEVER be the correct answer.
+
+The perspective of this exam is someone that ensures there are policies and procedures in place, risks are assessed and managed, and makes recommendations regarding security postures, NOT someone that does technical implementation / remediation of any kind.
